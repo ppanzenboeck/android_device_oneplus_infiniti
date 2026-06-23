@@ -109,6 +109,9 @@ odm/etc/spatializer/SPK_MOVIE_lvl9.bin
 odm/lib64/soundfx/libOplusSpatializerAidl.so
 odm/lib64/liboplus_audiox.so
 
+# Oplus feature flags
+my_product/etc/permissions/oplus.feature.android.xml:product/etc/permissions/oplus.feature.android.xml
+
 # Camera
 odm/bin/hw/vendor.oplus.hardware.cammidasservice-V1-service
 odm/etc/camera/AIAE_Models/AIAEVideoModelMain.bin
