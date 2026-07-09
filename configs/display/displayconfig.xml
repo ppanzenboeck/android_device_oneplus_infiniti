@@ -270,5 +270,22 @@
         <timeMaxSecs>300</timeMaxSecs>         // Maximum time of HBM allowed in that window.
         <timeMinSecs>60</timeMinSecs>          // Minimum time remaining required to switch
         </timing>                              //   HBM on for.
+
+        <sdrHdrRatioMap>
+            <point>
+                <sdrNits>2.000</sdrNits>
+                <hdrRatio>8.000</hdrRatio>
+            </point>
+            <point>
+                <sdrNits>500.000</sdrNits>
+                <hdrRatio>1.5</hdrRatio>
+            </point>
+        </sdrHdrRatioMap>
     </highBrightnessMode>
+    <screenBrightnessRampFastDecrease>1.0</screenBrightnessRampFastDecrease>
+    <screenBrightnessRampFastIncrease>1.0</screenBrightnessRampFastIncrease>
+    <screenBrightnessRampSlowDecrease>1.0</screenBrightnessRampSlowDecrease>
+    <screenBrightnessRampSlowIncrease>1.0</screenBrightnessRampSlowIncrease>
+    <screenBrightnessRampIncreaseMaxMillis>250</screenBrightnessRampIncreaseMaxMillis>
+    <screenBrightnessRampDecreaseMaxMillis>250</screenBrightnessRampDecreaseMaxMillis>
 </displayConfiguration>
